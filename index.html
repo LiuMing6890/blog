@@ -118,14 +118,14 @@
 
 <h2 id="使用"><a href="#使用" class="headerlink" title="使用"></a>使用</h2><p>本项目使用vs2019编译，选择Release下x86生成的SignToolHook.dll。这个dll需要注入到亚洲诚信数字签名工具中。主要是需要注入到CSignTool.exe和DSignTool.exe两个进程中。因为没有注入的exe程序，我们需要用LoadPE修改CSignTool.exe和DSignTool.exe的导入表，让CSignTool.exe和DSignTool.exe运行的时候自动加载SignToolHook.dll。具体操作如图（以修改DSignTool.exe的导入表为例）：</p>
 <ul>
-<li>打开LoadPE，点击【PE Editor】，选择DSignTool.exe工具，再弹出的新窗口中选择【Directories】。在弹出的新窗口中找到【ImportTable：】后的【…】，点击打开新窗口，在上面的列表中右键选择【add import…】。<br><img src="/blog/blog/images/signtoolhook/image1.png" alt="alt text"></li>
-<li>在【Dll：】后的编辑框中输入本项目生成的Dll名称:SignToolHook.dll，在【API：】后填写本项目中唯一的导出函数:Attach，不要勾选【Check imports for existence】，点击【+】添加后，点击【OK】即可。<br><img src="/blog/blog/images/signtoolhook/image2.png" alt="alt text"></li>
+<li>打开LoadPE，点击【PE Editor】，选择DSignTool.exe工具，再弹出的新窗口中选择【Directories】。在弹出的新窗口中找到【ImportTable：】后的【…】，点击打开新窗口，在上面的列表中右键选择【add import…】。<br><img src="/blog/images/signtoolhook/image1.png" alt="alt text"></li>
+<li>在【Dll：】后的编辑框中输入本项目生成的Dll名称:SignToolHook.dll，在【API：】后填写本项目中唯一的导出函数:Attach，不要勾选【Check imports for existence】，点击【+】添加后，点击【OK】即可。<br><img src="/blog/images/signtoolhook/image2.png" alt="alt text"></li>
 </ul>
 
       
     </div>
     <footer class="article-footer">
-      <a data-url="https://liuming6890.github.io/blog/2025/08/10/SignToolHook/" data-id="cmxg5dtxg0001vwpv821oetlr" data-title="签名工具时间修改" class="article-share-link"><span class="fa fa-share">分享</span></a>
+      <a data-url="https://liuming6890.github.io/blog/2025/08/10/SignToolHook/" data-id="cmxg5fz3200014kpv1pe83bxm" data-title="签名工具时间修改" class="article-share-link"><span class="fa fa-share">分享</span></a>
       
       
       
@@ -224,7 +224,7 @@
       
     </div>
     <footer class="article-footer">
-      <a data-url="https://liuming6890.github.io/blog/2024/06/22/sqlite3/" data-id="cmxg5dtxi0002vwpvbqu87yr4" data-title="Sqlite3操作实例" class="article-share-link"><span class="fa fa-share">分享</span></a>
+      <a data-url="https://liuming6890.github.io/blog/2024/06/22/sqlite3/" data-id="cmxg5fz3400024kpvfimb4pr3" data-title="Sqlite3操作实例" class="article-share-link"><span class="fa fa-share">分享</span></a>
       
       
       
