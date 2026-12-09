@@ -13,16 +13,16 @@
 <meta property="og:site_name" content="刘铭的博客">
 <meta property="og:description" content="背景过期的签名证书在签名工具中不可用，需要在使用的时候修改该工具中获取的时间，并修改时间校验结果 说明本项目使用Hook的方式对签名工具来实时修改获取的时间和修改时间校验结果。 Hook函数 CertVerifyTimeValidity时间校验函数，直接返回0即可 GetLocalTime获取本地时间函数，在hook函数中调用真实的函数获取本地之间，然后根据hook.ini文件中配置的时间来修改年">
 <meta property="og:locale" content="zh_CN">
-<meta property="og:image" content="https://liuming6890.github.io/images/signtoolhook/image1.png">
-<meta property="og:image" content="https://liuming6890.github.io/images/signtoolhook/image2.png">
+<meta property="og:image" content="https://liuming6890.github.io/blog/blog/images/signtoolhook/image1.png">
+<meta property="og:image" content="https://liuming6890.github.io/blog/blog/images/signtoolhook/image2.png">
 <meta property="article:published_time" content="2025-08-10T07:00:00.000Z">
-<meta property="article:modified_time" content="2026-12-08T14:53:59.246Z">
+<meta property="article:modified_time" content="2026-12-09T13:10:39.842Z">
 <meta property="article:author" content="liuming">
 <meta property="article:tag" content="Hook">
 <meta property="article:tag" content="Detours">
 <meta property="article:tag" content="签名工具">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:image" content="https://liuming6890.github.io/images/signtoolhook/image1.png">
+<meta name="twitter:image" content="https://liuming6890.github.io/blog/blog/images/signtoolhook/image1.png">
   
     <link rel="alternate" href="/blog/atom.xml" title="刘铭的博客" type="application/atom+xml">
   
@@ -124,14 +124,14 @@
 
 <h2 id="使用"><a href="#使用" class="headerlink" title="使用"></a>使用</h2><p>本项目使用vs2019编译，选择Release下x86生成的SignToolHook.dll。这个dll需要注入到亚洲诚信数字签名工具中。主要是需要注入到CSignTool.exe和DSignTool.exe两个进程中。因为没有注入的exe程序，我们需要用LoadPE修改CSignTool.exe和DSignTool.exe的导入表，让CSignTool.exe和DSignTool.exe运行的时候自动加载SignToolHook.dll。具体操作如图（以修改DSignTool.exe的导入表为例）：</p>
 <ul>
-<li>打开LoadPE，点击【PE Editor】，选择DSignTool.exe工具，再弹出的新窗口中选择【Directories】。在弹出的新窗口中找到【ImportTable：】后的【…】，点击打开新窗口，在上面的列表中右键选择【add import…】。<br><img src="/images/signtoolhook/image1.png" alt="alt text"></li>
-<li>在【Dll：】后的编辑框中输入本项目生成的Dll名称:SignToolHook.dll，在【API：】后填写本项目中唯一的导出函数:Attach，不要勾选【Check imports for existence】，点击【+】添加后，点击【OK】即可。<br><img src="/images/signtoolhook/image2.png" alt="alt text"></li>
+<li>打开LoadPE，点击【PE Editor】，选择DSignTool.exe工具，再弹出的新窗口中选择【Directories】。在弹出的新窗口中找到【ImportTable：】后的【…】，点击打开新窗口，在上面的列表中右键选择【add import…】。<br><img src="/blog/blog/images/signtoolhook/image1.png" alt="alt text"></li>
+<li>在【Dll：】后的编辑框中输入本项目生成的Dll名称:SignToolHook.dll，在【API：】后填写本项目中唯一的导出函数:Attach，不要勾选【Check imports for existence】，点击【+】添加后，点击【OK】即可。<br><img src="/blog/blog/images/signtoolhook/image2.png" alt="alt text"></li>
 </ul>
 
       
     </div>
     <footer class="article-footer">
-      <a data-url="https://liuming6890.github.io/blog/2025/08/10/SignToolHook/" data-id="cmx1jcpxq00004z6fblgp0l55" data-title="签名工具时间修改" class="article-share-link"><span class="fa fa-share">分享</span></a>
+      <a data-url="https://liuming6890.github.io/blog/2025/08/10/SignToolHook/" data-id="cmxg5dtxg0001vwpv821oetlr" data-title="签名工具时间修改" class="article-share-link"><span class="fa fa-share">分享</span></a>
       
       
       
